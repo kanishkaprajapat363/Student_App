@@ -43,6 +43,4 @@ Premium Students Notes App — React + Node.js + MySQL with JWT auth and Admin p
    - npm run dev
 4. Open http://localhost:5173 (Vite default) and backend at port set in .env (default 5000)
 
-## Notes
-- Uploads are stored in backend/uploads
-- For a production-ready deploy, use cloud file storage (S3/Cloudinary) and secure secrets.
+
