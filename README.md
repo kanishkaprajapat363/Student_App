@@ -1,4 +1,4 @@
-# Students Notes App (Option B - Premium)
+# Students Notes App 
 
 Premium Students Notes App — React + Node.js + MySQL with JWT auth and Admin panel.
 
